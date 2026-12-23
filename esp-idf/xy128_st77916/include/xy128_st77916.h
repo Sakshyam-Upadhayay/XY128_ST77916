@@ -1,5 +1,5 @@
 #pragma once
-// ESP-IDF driver for the 1.28" round 240x240 display XY128YTR S70 (ST77916).
+// ESP-IDF driver for the 1.28" round 240x240 display XY1.28YTFT-S7P (ST77916).
 #include "driver/spi_master.h"
 #include "esp_err.h"
 #include "esp_lcd_panel_io.h"

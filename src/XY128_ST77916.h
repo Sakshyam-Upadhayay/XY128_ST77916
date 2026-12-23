@@ -1,5 +1,5 @@
 #pragma once
-// Driver for the 1.28" round 240x240 SPI display XY128YTR S70. It is sold as
+// Driver for the 1.28" round 240x240 SPI display XY1.28YTFT-S7P. It is sold as
 // GC9A01 but contains a Sitronix ST77916. All Adafruit_GFX calls work on it.
 // https://github.com/Sakshyam-Upadhayay/XY128_ST77916
 #include <Adafruit_GFX.h>

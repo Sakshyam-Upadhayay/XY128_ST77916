@@ -1,6 +1,6 @@
 # XY128 / ST77916 round display for ESP-IDF
 
-Native ESP-IDF driver for the 1.28" round 240x240 display **XY128YTR S70**. It is
+Native ESP-IDF driver for the 1.28" round 240x240 display **XY1.28YTFT-S7P**. It is
 sold as GC9A01 but contains a Sitronix ST77916. Needs ESP-IDF 5.4 or newer.
 
 ```c

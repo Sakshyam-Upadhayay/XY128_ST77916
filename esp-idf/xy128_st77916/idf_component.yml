@@ -1,5 +1,5 @@
-version: "1.0.0"
-description: GC9A01-labelled 1.28" round 240x240 SPI display XY128YTR S70, which is really an ST77916
+version: "1.0.1"
+description: GC9A01-labelled 1.28" round 240x240 SPI display XY1.28YTFT-S7P, which is really an ST77916
 url: https://github.com/Sakshyam-Upadhayay/XY128_ST77916
 repository: https://github.com/Sakshyam-Upadhayay/XY128_ST77916.git
 issues: https://github.com/Sakshyam-Upadhayay/XY128_ST77916/issues

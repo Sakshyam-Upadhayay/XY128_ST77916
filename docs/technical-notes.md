@@ -2,7 +2,7 @@
 
 ## It is not a GC9A01
 
-The flex cable says `XY128YTR S70 IC:GC9A01`, but the chip says otherwise. SDA works in both
+The board is printed `XY1.28YTFT-S7P`, `240*240`, `IC:GC9A01`, but the chip says otherwise. SDA works in both
 directions, so its registers can be read by toggling the pins:
 
 | Read | This panel | A real GC9A01 |

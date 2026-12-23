@@ -1,14 +1,21 @@
-# XY128_ST77916: driver for the round "GC9A01" display XY128YTR S70
+# XY128_ST77916: driver for the round "GC9A01" display XY1.28YTFT-S7P
 
 **1.28" round 240x240 SPI TFT, sold as GC9A01 but really an ST77916. For Arduino IDE, PlatformIO and ESP-IDF.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Does your round "GC9A01" display light up but stay black, whichever library you try?
-It may not be a GC9A01 at all. The panel labelled **`XY128YTR S70 IC:GC9A01`**
-actually contains a **Sitronix ST77916**, set up for 240x240. GC9A01 drivers cannot
-start it, and the usual ST77916 drivers are written for 360-line panels, so they
-fail too.
+It may not be a GC9A01 at all. Check the print on the back of the blue board:
+
+```
+XY1.28YTFT-S7P
+240*240
+IC:GC9A01
+```
+
+Despite that print, this module contains a **Sitronix ST77916**, set up for 240x240.
+GC9A01 drivers cannot start it, and the usual ST77916 drivers are written for 360-line
+panels, so they fail too.
 
 This library has the right settings, worked out on the real panel.
 
@@ -49,10 +56,13 @@ lib_deps = https://github.com/Sakshyam-Upadhayay/XY128_ST77916.git
 \* 5 V boards need a level shifter on all five signals. The display's inputs are 3.3 V.
 
 These are the defaults in [`XY128_Pins.h`](src/XY128_Pins.h). You can use other pins; just
-pass them in. Avoid the board's MISO pin for DC, CS and RST. The backlight has no pin and
+pass them in. Avoid the board's MISO pin for DC, CS and RST.
+The module's print says CS and RST may be left unconnected, but this library needs RST. The backlight has no pin and
 is always on.
 
-Full schematic of the module: [docs/schematic.pdf](docs/schematic.pdf)
+Schematic of the module: [docs/schematic.pdf](docs/schematic.pdf). It follows the seller's drawing, so
+part numbers differ from the print on the XY1.28YTFT-S7P board (the CS pull-down is R8 in the
+drawing and R7 on the board).
 
 ## Use
 

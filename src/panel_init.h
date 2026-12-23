@@ -1,5 +1,5 @@
 #pragma once
-// ST77916 setup for the XY128YTR S70 glass, confirmed on the real panel.
+// ST77916 setup for the XY1.28YTFT-S7P display, confirmed on the real panel.
 // Based on Arduino_GFX's st77916_150 table, with two changes for this glass:
 //  - resolution and gate timing recalculated from 360 to 240 lines
 //  - gate pin order (C0h-C9h, D0h-D9h) reversed
