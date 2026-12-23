@@ -1,8 +1,8 @@
 {
   "name": "XY128_ST77916",
   "version": "1.0.0",
-  "description": "Driver for the 1.28 inch round 240x240 display XY128YTR S70, sold as GC9A01 but built with a Sitronix ST77916. For round SPI displays that stay black with every GC9A01 library. Works with all Adafruit GFX drawing functions.",
-  "keywords": ["display", "round", "tft", "lcd", "st77916", "gc9a01", "xy128", "240x240", "spi", "gfx"],
+  "description": "Driver for the GC9A01-labelled 1.28 inch round 240x240 display XY128YTR S70, which is really a Sitronix ST77916. For round SPI TFT modules that stay black with every GC9A01 library. Works with all Adafruit GFX drawing functions.",
+  "keywords": ["gc9a01", "gc9a01a", "st77916", "xy128", "xy128ytr", "display", "round", "tft", "lcd", "240x240", "spi", "gfx"],
   "repository": { "type": "git", "url": "https://github.com/Sakshyam-Upadhayay/XY128_ST77916.git" },
   "homepage": "https://github.com/Sakshyam-Upadhayay/XY128_ST77916",
   "authors": [{ "name": "Sakshyam Upadhayay", "url": "https://github.com/Sakshyam-Upadhayay", "maintainer": true }],

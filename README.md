@@ -1,6 +1,6 @@
-# XY128_ST77916
+# XY128_ST77916: driver for the round "GC9A01" display XY128YTR S70
 
-**Driver for the 1.28" round 240x240 SPI display "XY128YTR S70", for Arduino IDE, PlatformIO and ESP-IDF.**
+**1.28" round 240x240 SPI TFT, sold as GC9A01 but really an ST77916. For Arduino IDE, PlatformIO and ESP-IDF.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -20,9 +20,9 @@ This library has the right settings, worked out on the real panel.
 
 ## Install
 
-**Arduino IDE:** download this repository with *Code > Download ZIP*, then *Sketch >
-Include Library > Add .ZIP Library*. Also install *Adafruit GFX Library* from the
-Library Manager.
+**Arduino IDE:** open the Library Manager, search for `GC9A01` or `XY128` and install
+**XY128_ST77916**. If it is not listed yet, use *Code > Download ZIP* on this page, then
+*Sketch > Include Library > Add .ZIP Library*, and install *Adafruit GFX Library* as well.
 
 **PlatformIO:** add this to `platformio.ini`:
 
@@ -102,6 +102,8 @@ and say how it went.
 
 ## Troubleshooting
 
+- **I have a real GC9A01:** use a GC9A01 library, such as Adafruit_GC9A01A. This one is only for
+  the ST77916 version.
 - **Black screen, backlight on:** run the `PanelCheck` example. It reads the chip's ID and
   tells you whether this is the right library.
 - **Noise or wrong pixels:** use shorter wires or a fixed lower speed, e.g. `lcd.begin(4000000)`.
