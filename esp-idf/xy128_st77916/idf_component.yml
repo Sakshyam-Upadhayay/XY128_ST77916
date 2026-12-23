@@ -1,0 +1,19 @@
+version: "1.0.0"
+description: 1.28" round 240x240 SPI display XY128YTR S70, sold as GC9A01 but built with an ST77916
+url: https://github.com/Sakshyam-Upadhayay/XY128_ST77916
+repository: https://github.com/Sakshyam-Upadhayay/XY128_ST77916.git
+issues: https://github.com/Sakshyam-Upadhayay/XY128_ST77916/issues
+license: MIT
+maintainers:
+  - Sakshyam Upadhayay
+tags:
+  - display
+  - lcd
+  - round
+  - st77916
+  - gc9a01
+dependencies:
+  idf: ">=5.4"
+  espressif/esp_lcd_st77916:
+    version: "^2.0.0"
+    public: true
